@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkımızda | Duru Grup</title>
+  <meta name="description" content="Duru Grup; gıda, içecek, temizlik, kozmetik ve kişisel bakım ürünlerinin satışını ve dağıtımını yapan yarım asırlık kurumsal dağıtım gücü.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  
+  <script data-purpose="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            duru: {
+              red: '#D20A11',
+              darkred: '#B1080E',
+              navy: '#001E61',
+              darknavy: '#001444',
+              softnavy: '#0A2A7A',
+              cream: '#FCF9F8',
+              slate: '#4B5563',
+              muted: '#6B7280',
+              border: '#E5E7EB'
+            }
+          },
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'sans-serif'],
+            serif: ['EB Garamond', 'Cinzel', 'Playfair Display', 'Times New Roman', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <style>
+    .font-brand-serif { font-family: 'EB Garamond', 'Cinzel', Georgia, serif; letter-spacing: -0.01em; }
+    .koc-divider { width: 2px; height: 36px; background-color: #D20A11; margin: 1.25rem auto; }
+    .corporate-transition { transition: all 0.25s ease-in-out; }
+    @keyframes marquee { 0% { transform: translateX(0%); } 100% { transform: translateX(-50%); } }
+    .animate-marquee { display: flex; width: 200%; animation: marquee 28s linear infinite; }
+    .animate-marquee:hover { animation-play-state: paused; }
+    .duru-signature-card { border-radius: 24px 0 24px 0; }
+  </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-duru-red selection:text-white flex flex-col min-h-screen">
+<!-- BEGIN: TopBar -->
+<aside class="bg-duru-navy text-white text-xs border-b border-white/10 hidden md:block" data-purpose="top-announcement-bar">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex justify-between items-center tracking-wide">
+    <div class="flex items-center space-x-3 text-slate-200">
+      <span class="inline-block w-2 h-2 rounded-full bg-duru-red animate-pulse"></span>
+      <span class="font-medium">1973'ten Beri Kurumsal Tedarik &amp; Dağıtım Gücü</span>
+    </div>
+    <div class="flex items-center space-x-6 text-slate-300 font-medium">
+      <a class="hover:text-white corporate-transition" href="faaliyet-alanlari.html">Faaliyet Alanlarımız</a>
+      <span class="text-white/20">|</span>
+      <a class="hover:text-white corporate-transition" href="is-ortaklari.html">İş Ortakları &amp; Markalar</a>
+      <span class="text-white/20">|</span>
+      <a class="hover:text-white corporate-transition" href="insan-kaynaklari.html">İnsan Kaynakları</a>
+      <span class="text-white/20">|</span>
+      <a class="hover:text-white corporate-transition" href="iletisim.html">İletişim &amp; Teklif</a>
+      <span class="text-white/20">|</span>
+      <div class="flex items-center space-x-2 text-white font-semibold">
+        <span class="text-white border-b-2 border-duru-red pb-0.5 cursor-default">TR</span>
+      </div>
+    </div>
+  </div>
+</aside>
+<!-- END: TopBar -->
+
+<!-- BEGIN: MainHeader -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20 md:h-24">
+      <a class="flex items-center space-x-3 group py-2" data-purpose="brand-logo" href="index.html">
+        <svg aria-label="Duru Grup Amblem" class="w-10 h-10 md:w-12 md:h-12 text-duru-red transition-transform group-hover:scale-105 duration-300" fill="currentColor" viewBox="0 0 100 100">
+          <path d="M50 8 C46 22, 34 32, 34 46 C34 58, 44 68, 56 68 C48 62, 45 52, 47 43 C49 32, 57 20, 50 8 Z" fill="#D20A11"></path>
+          <path d="M57 26 C53 38, 48 48, 50 58 C52 64, 58 70, 65 67 C61 63, 59 55, 60 48 C62 38, 68 31, 57 26 Z" fill="#D20A11"></path>
+          <path d="M38 32 C34 42, 31 52, 33 60 C35 66, 40 70, 46 68 C42 63, 40 55, 41 48 C43 40, 46 35, 38 32 Z" fill="#D20A11"></path>
+        </svg>
+        <div class="flex flex-col">
+          <div class="flex items-baseline space-x-1.5">
+            <span class="font-serif font-bold text-2xl md:text-3xl text-duru-red tracking-tight leading-none">DURU</span>
+            <span class="font-serif italic font-semibold text-xs md:text-sm text-duru-navy tracking-tight">50. yıl</span>
+          </div>
+          <div class="flex justify-between items-center text-[9px] md:text-[10px] tracking-[0.28em] text-duru-navy font-semibold mt-1">
+            <span>GRUP</span>
+            <span>1973</span>
+          </div>
+        </div>
+      </a>
+
+      <nav class="hidden xl:flex items-center space-x-6 text-sm font-medium text-slate-800" data-purpose="primary-navigation">
+        <div class="relative group py-6">
+          <a class="flex items-center space-x-1 text-duru-red border-b-2 border-duru-red py-1 font-bold corporate-transition" href="hakkimizda.html">
+            <span>Kurumsal</span>
+            <svg class="w-4 h-4 text-gray-400 group-hover:text-duru-red transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+          </a>
+          <div class="absolute left-0 top-full w-60 bg-white border border-gray-100 shadow-xl rounded-b-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2.5 z-50">
+            <a class="block px-5 py-2.5 text-xs font-bold text-duru-red bg-red-50/60" href="hakkimizda.html">Hakkımızda</a>
+            <a class="block px-5 py-2.5 text-xs font-medium text-slate-700 hover:bg-gray-50 hover:text-duru-red" href="tarihce.html">Tarihçemiz (1973–2024)</a>
+            <a class="block px-5 py-2.5 text-xs font-medium text-slate-700 hover:bg-gray-50 hover:text-duru-red" href="sirket-kulturu.html">Şirket Kültürümüz</a>
+            <a class="block px-5 py-2.5 text-xs font-medium text-slate-700 hover:bg-gray-50 hover:text-duru-red" href="sosyal-sorumluluk.html">Sosyal Sorumluluk &amp; Akademi</a>
+          </div>
+        </div>
+        <a class="hover:text-duru-red corporate-transition py-1 font-semibold" href="faaliyet-alanlari.html">Faaliyet Alanlarımız</a>
+        <a class="hover:text-duru-red corporate-transition py-1 font-semibold" href="lojistik-agi.html">Lojistik Ağımız</a>
+        <a class="hover:text-duru-red corporate-transition py-1 font-semibold" href="is-ortaklari.html">İş Ortakları</a>
+        <a class="hover:text-duru-red corporate-transition py-1 font-semibold" href="insan-kaynaklari.html">İnsan Kaynakları</a>
+        <a class="hover:text-duru-red corporate-transition py-1 font-semibold" href="iletisim.html">İletişim</a>
+      </nav>
+
+      <div class="flex items-center space-x-3 md:space-x-4">
+        <button aria-label="Site içi arama" data-open-search class="p-2 text-slate-600 hover:text-duru-red hover:bg-gray-100 rounded-full corporate-transition" type="button">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </button>
+        <a class="inline-flex items-center justify-center px-4 md:px-5 py-2.5 text-xs md:text-sm font-semibold text-white bg-duru-red hover:bg-duru-darkred rounded corporate-transition shadow-sm shadow-duru-red/25 gap-1.5" href="sanal-depo-b2b.html">
+          <span>Sanal Depo B2B</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </a>
+        <button id="mobile-menu-toggle" aria-expanded="false" aria-label="Menüyü aç" class="xl:hidden p-2 text-slate-700 hover:text-duru-red rounded-lg border border-gray-200" type="button">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- END: MainHeader -->
+
+<!-- Mobile Navigation Drawer -->
+<div id="mobile-menu-drawer" class="fixed inset-0 z-[70] hidden" role="dialog" aria-modal="true" aria-label="Mobil Menü">
+  <div id="mobile-menu-backdrop" class="fixed inset-0 bg-duru-darknavy/60 backdrop-blur-sm"></div>
+  <div class="fixed right-0 top-0 bottom-0 w-80 max-w-[85vw] bg-white shadow-2xl flex flex-col overflow-y-auto">
+    <div class="p-5 border-b border-gray-200 flex items-center justify-between bg-duru-navy text-white">
+      <div>
+        <div class="font-serif font-bold text-xl tracking-tight">DURU GRUP</div>
+        <div class="text-[10px] tracking-[0.2em] text-slate-300 uppercase">1973 • 50. Yıl</div>
+      </div>
+      <button id="mobile-menu-close" type="button" aria-label="Menüyü kapat" class="p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="p-5 space-y-1 flex-1 text-sm">
+      <a href="index.html" class="block px-3 py-2.5 rounded-lg font-semibold text-slate-800 hover:bg-red-50 hover:text-duru-red">Ana Sayfa</a>
+      <div class="pt-3 pb-1 px-3 text-[10px] font-bold uppercase tracking-widest text-slate-400">Kurumsal</div>
+      <a href="hakkimizda.html" class="block px-3 py-2 rounded-lg font-medium text-slate-700 hover:bg-red-50 hover:text-duru-red">Hakkımızda</a>
+      <a href="tarihce.html" class="block px-3 py-2 rounded-lg font-medium text-slate-700 hover:bg-red-50 hover:text-duru-red">Tarihçemiz (1973–2024)</a>
+      <a href="sirket-kulturu.html" class="block px-3 py-2 rounded-lg font-medium text-slate-700 hover:bg-red-50 hover:text-duru-red">Şirket Kültürümüz</a>
+      <a href="sosyal-sorumluluk.html" class="block px-3 py-2 rounded-lg font-medium text-slate-700 hover:bg-red-50 hover:text-duru-red">Sosyal Sorumluluk &amp; Akademi</a>
+      <div class="pt-3 pb-1 px-3 text-[10px] font-bold uppercase tracking-widest text-slate-400">Operasyon &amp; İş Birliği</div>
+      <a href="faaliyet-alanlari.html" class="block px-3 py-2 rounded-lg font-medium text-slate-700 hover:bg-red-50 hover:text-duru-red">Faaliyet Alanlarımız</a>
+      <a href="lojistik-agi.html" class="block px-3 py-2 rounded-lg font-medium text-slate-700 hover:bg-red-50 hover:text-duru-red">Lojistik Ağımız</a>
+      <a href="is-ortaklari.html" class="block px-3 py-2 rounded-lg font-medium text-slate-700 hover:bg-red-50 hover:text-duru-red">İş Ortakları &amp; Markalar</a>
+      <a href="insan-kaynaklari.html" class="block px-3 py-2 rounded-lg font-medium text-slate-700 hover:bg-red-50 hover:text-duru-red">İnsan Kaynakları</a>
+      <a href="iletisim.html" class="block px-3 py-2 rounded-lg font-medium text-slate-700 hover:bg-red-50 hover:text-duru-red">İletişim &amp; Teklif</a>
+    </nav>
+    <div class="p-5 border-t border-gray-200 bg-slate-50 space-y-3">
+      <a href="sanal-depo-b2b.html" class="w-full inline-flex items-center justify-center px-4 py-3 bg-duru-red hover:bg-duru-darkred text-white text-xs font-bold rounded uppercase tracking-wider">Sanal Depo B2B Giriş</a>
+      <div class="text-[11px] text-slate-500 text-center">+90 (216) 444 00 50 • kurumsal@durugrup.com.tr</div>
+    </div>
+  </div>
+</div>
+
+<!-- Global Site Search Modal -->
+<div id="site-search-modal" class="fixed inset-0 z-[80] hidden" role="dialog" aria-modal="true" aria-label="Site İçi Arama">
+  <div id="site-search-backdrop" class="fixed inset-0 bg-duru-darknavy/55 backdrop-blur-sm"></div>
+  <div class="relative z-10 max-w-xl mx-auto mt-20 px-4">
+    <div class="bg-white rounded-xl shadow-2xl border border-gray-200 overflow-hidden">
+      <div class="flex items-center px-4 py-3 border-b border-gray-200 bg-slate-50">
+        <span class="material-symbols-outlined text-duru-red mr-3">search</span>
+        <input id="site-search-input" type="search" placeholder="Sayfa, kategori, marka veya depo arayın... (örn. Tarihçe, P&amp;G, Manavgat)" class="w-full bg-transparent border-0 text-sm text-slate-800 placeholder-slate-400 focus:ring-0">
+        <button id="site-search-close" type="button" aria-label="Aramayı kapat" class="p-1.5 text-slate-500 hover:text-duru-red rounded">
+          <span class="material-symbols-outlined text-xl">close</span>
+        </button>
+      </div>
+      <div id="site-search-results" class="max-h-80 overflow-y-auto divide-y divide-gray-100"></div>
+      <div class="px-4 py-2.5 bg-slate-50 border-t border-gray-100 flex items-center justify-between text-[11px] text-slate-400">
+        <span>Hızlı Arama • Duru Grup Kurumsal</span>
+        <span class="font-mono">ESC ile kapat</span>
+      </div>
+    </div>
+  </div>
+</div>
+<main class="flex-1">
+<section class="relative bg-duru-darknavy text-white overflow-hidden border-b border-white/10">
+  <div class="absolute inset-0 pointer-events-none">
+    <div class="absolute inset-0 bg-gradient-to-br from-duru-darknavy via-duru-navy to-[#091f52]"></div>
+    <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-duru-red/15 blur-3xl"></div>
+    <div class="absolute left-0 bottom-0 w-full h-px bg-gradient-to-r from-transparent via-duru-red/60 to-transparent"></div>
+  </div>
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20">
+    <nav aria-label="Breadcrumb" class="flex items-center space-x-2 text-xs text-slate-300 mb-6">
+      <a href="index.html" class="hover:text-white corporate-transition">Ana Sayfa</a>
+      <span class="text-white/40">/</span>
+      
+      <span class="text-white font-semibold">Hakkımızda</span>
+    </nav>
+    <div class="max-w-3xl space-y-4">
+      <div class="inline-flex items-center space-x-2 bg-white/10 border border-white/15 px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest uppercase text-red-200">
+        <span class="w-2 h-2 rounded-full bg-duru-red"></span>
+        <span>KURUMSAL • 1973'TEN BU YANA</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-serif font-bold tracking-tight text-white leading-tight">Hakkımızda</h1>
+      <p class="text-sm sm:text-base text-slate-200 leading-relaxed font-light">Duru Grup; gıda, içecek, temizlik, kozmetik ve kişisel bakım ürünlerinin satışını ve dağıtımını yapar. Üretici markaların ürünlerini depolarımızdan perakende noktalarına, otellere, restoranlara ve toptancılara ulaştırırız.</p>
+      <div class="pt-4 flex flex-wrap gap-3">
+          <a href="tarihce.html" class="inline-flex items-center px-6 py-3 bg-duru-red hover:bg-duru-darkred text-white text-xs font-bold rounded uppercase tracking-wider corporate-transition">50 Yıllık Tarihçemiz →</a>
+          <a href="sanal-depo-b2b.html" class="inline-flex items-center px-6 py-3 bg-white/10 hover:bg-white hover:text-duru-navy text-white border border-white/25 text-xs font-bold rounded uppercase tracking-wider corporate-transition">Duru Sanal Depo B2B</a>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ne Dağıtıyoruz -->
+<section class="py-16 lg:py-20 bg-white border-b border-gray-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs font-bold tracking-widest text-duru-red uppercase">ÜRÜN GRUPLARIMIZ</span>
+      <h2 class="mt-2 text-3xl md:text-4xl font-serif font-bold text-slate-900">Ne Dağıtıyoruz?</h2>
+      <p class="mt-3 text-sm text-slate-600">Ulusal ve uluslararası üretici markaların ürünlerini modern depolarımızdan güçlü lojistik ağımızla güvenle ulaştırıyoruz.</p>
+      <div class="koc-divider"></div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="p-6 bg-slate-50 rounded-xl border border-gray-200 hover:border-duru-red hover:shadow-lg corporate-transition flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-lg bg-red-50 text-duru-red flex items-center justify-center mb-4">
+            <span class="material-symbols-outlined text-2xl">bakery_dining</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Gıda</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">Temel gıda ve atıştırmalık ürünleri.</p>
+        </div>
+        <a href="faaliyet-alanlari.html#gida" class="mt-6 pt-3 border-t border-gray-200 text-xs font-semibold text-duru-red flex items-center justify-between hover:underline">
+          <span>Kategori Detayı</span><span>→</span>
+        </a>
+      </div>
+
+      <div class="p-6 bg-slate-50 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-lg corporate-transition flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-lg bg-blue-50 text-duru-navy flex items-center justify-center mb-4">
+            <span class="material-symbols-outlined text-2xl">local_drink</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">İçecek</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">Gazlı ve gazsız içecekler, bira.</p>
+        </div>
+        <a href="faaliyet-alanlari.html#icecek" class="mt-6 pt-3 border-t border-gray-200 text-xs font-semibold text-duru-navy flex items-center justify-between hover:underline">
+          <span>Kategori Detayı</span><span>→</span>
+        </a>
+      </div>
+
+      <div class="p-6 bg-slate-50 rounded-xl border border-gray-200 hover:border-duru-red hover:shadow-lg corporate-transition flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-lg bg-red-50 text-duru-red flex items-center justify-center mb-4">
+            <span class="material-symbols-outlined text-2xl">cleaning_services</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Temizlik</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">Ev ve endüstriyel temizlik ürünleri.</p>
+        </div>
+        <a href="faaliyet-alanlari.html#temizlik" class="mt-6 pt-3 border-t border-gray-200 text-xs font-semibold text-duru-red flex items-center justify-between hover:underline">
+          <span>Kategori Detayı</span><span>→</span>
+        </a>
+      </div>
+
+      <div class="p-6 bg-slate-50 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-lg corporate-transition flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-lg bg-blue-50 text-duru-navy flex items-center justify-center mb-4">
+            <span class="material-symbols-outlined text-2xl">spa</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Kozmetik ve Kişisel Bakım</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">Cilt, saç ve bebek bakım ürünleri.</p>
+        </div>
+        <a href="faaliyet-alanlari.html#kozmetik" class="mt-6 pt-3 border-t border-gray-200 text-xs font-semibold text-duru-navy flex items-center justify-between hover:underline">
+          <span>Kategori Detayı</span><span>→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Kimlere Hizmet Veriyoruz (4 Kanal) -->
+<section class="py-16 lg:py-20 bg-slate-50 border-b border-gray-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs font-bold tracking-widest text-duru-red uppercase">SATIŞ &amp; DAĞITIM KANALLARIMIZ</span>
+      <h2 class="mt-2 text-3xl md:text-4xl font-serif font-bold text-slate-900">Kimlere Hizmet Veriyoruz?</h2>
+      <p class="mt-3 text-sm text-slate-600">Dört ana ticari kanal üzerinden Türkiye'nin dört bir yanındaki iş ortaklarımıza kesintisiz tedarik sağlıyoruz.</p>
+      <div class="koc-divider"></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white p-7 rounded-xl border border-gray-200 shadow-sm hover:border-duru-red corporate-transition flex items-start space-x-5">
+        <div class="w-14 h-14 rounded-lg bg-red-50 text-duru-red flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-3xl">storefront</span>
+        </div>
+        <div>
+          <span class="text-[11px] font-bold text-duru-red uppercase tracking-wider">Kanal 01</span>
+          <h3 class="text-xl font-serif font-bold text-slate-900 mt-0.5">Perakende</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Bakkal, market ve zincir mağazalar için düzenli rut planlaması, raf sürekliliği ve hızlı ikmal.</p>
+        </div>
+      </div>
+
+      <div class="bg-white p-7 rounded-xl border border-gray-200 shadow-sm hover:border-duru-navy corporate-transition flex items-start space-x-5">
+        <div class="w-14 h-14 rounded-lg bg-blue-50 text-duru-navy flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-3xl">hotel</span>
+        </div>
+        <div>
+          <span class="text-[11px] font-bold text-duru-navy uppercase tracking-wider">Kanal 02</span>
+          <h3 class="text-xl font-serif font-bold text-slate-900 mt-0.5">Ev Dışı Tüketim (HORECA)</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Oteller, restoranlar ve kafeler için yüksek sezon kapasitesine uyumlu toplu tüketim ve özel tedarik çözümleri.</p>
+        </div>
+      </div>
+
+      <div class="bg-white p-7 rounded-xl border border-gray-200 shadow-sm hover:border-duru-navy corporate-transition flex items-start space-x-5">
+        <div class="w-14 h-14 rounded-lg bg-blue-50 text-duru-navy flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-3xl">shopping_cart_checkout</span>
+        </div>
+        <div>
+          <span class="text-[11px] font-bold text-duru-navy uppercase tracking-wider">Kanal 03</span>
+          <h3 class="text-xl font-serif font-bold text-slate-900 mt-0.5">Cash&amp;Carry</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed"><strong>Upron Cash&amp;Carry</strong> ile toptan satış; ticari işletmeler ve profesyoneller için geniş ürün çeşidiyle hızlı tedarik.</p>
+        </div>
+      </div>
+
+      <div class="bg-duru-navy text-white p-7 rounded-xl border border-duru-softnavy shadow-md flex items-start space-x-5">
+        <div class="w-14 h-14 rounded-lg bg-duru-red text-white flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-3xl">devices</span>
+        </div>
+        <div class="flex-1">
+          <span class="text-[11px] font-bold text-red-300 uppercase tracking-wider">Kanal 04 • Dijital</span>
+          <h3 class="text-xl font-serif font-bold text-white mt-0.5">Online B2B</h3>
+          <p class="text-sm text-slate-200 mt-2 leading-relaxed">Müşterilerimiz <strong>Duru Sanal Depo</strong> üzerinden 7/24 sipariş verebilir.</p>
+          <div class="mt-4">
+            <a href="sanal-depo-b2b.html" class="inline-flex items-center px-5 py-2.5 bg-duru-red hover:bg-duru-darkred text-white text-xs font-bold rounded uppercase tracking-wider corporate-transition gap-1.5">
+              <span>Sanal Depo</span>
+              <span class="material-symbols-outlined text-base">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sayılarla Duru -->
+<section class="py-16 bg-slate-900 text-white border-b border-gray-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-bold tracking-widest text-red-300 uppercase">BİR BAKIŞTA DURU GRUP</span>
+      <h2 class="mt-2 text-3xl md:text-4xl font-serif font-bold text-white">Sayılarla Duru</h2>
+      <div class="w-12 h-0.5 bg-duru-red mx-auto mt-4"></div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-duru-navy p-6 rounded-lg border-t-4 border-duru-red text-center">
+        <div class="text-3xl md:text-4xl font-extrabold font-sans text-white">1973'ten</div>
+        <div class="text-xs text-slate-300 mt-2 font-medium uppercase tracking-wider">Bu Yana Yarım Asırlık Güven</div>
+      </div>
+      <div class="bg-duru-red p-6 rounded-lg border-t-4 border-white/40 text-center">
+        <div class="text-3xl md:text-4xl font-extrabold font-sans text-white">32.000</div>
+        <div class="text-xs text-red-100 mt-2 font-medium uppercase tracking-wider">Aktif Satış Noktası</div>
+      </div>
+      <div class="bg-duru-navy p-6 rounded-lg border-t-4 border-duru-red text-center">
+        <div class="text-3xl md:text-4xl font-extrabold font-sans text-white">5+</div>
+        <div class="text-xs text-slate-300 mt-2 font-medium uppercase tracking-wider">Bölgesel Stratejik Depo</div>
+      </div>
+      <div class="bg-duru-red p-6 rounded-lg border-t-4 border-white/40 text-center">
+        <div class="text-3xl md:text-4xl font-extrabold font-sans text-white">60+</div>
+        <div class="text-xs text-red-100 mt-2 font-medium uppercase tracking-wider">Ulusal &amp; Uluslararası Marka</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Çalıştığımız Markalar (Logo Şeridi) -->
+<section class="py-16 bg-white border-b border-gray-200 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-8">
+    <span class="text-xs font-bold tracking-widest text-duru-red uppercase">GÜÇLÜ İŞ BİRLİKLERİ</span>
+    <h2 class="mt-2 text-2xl md:text-3xl font-serif font-bold text-slate-900">Çalıştığımız Markalar</h2>
+    <p class="mt-2 text-sm text-slate-600 max-w-2xl mx-auto">P&amp;G, Coca-Cola İçecek, Anadolu Efes, Philip Morris, Hunca ve sektörün lider diğer markaları.</p>
+  </div>
+  <div class="relative w-full overflow-hidden py-5 bg-slate-50 border-y border-gray-100">
+    <div class="animate-marquee flex items-center">
+      <div class="flex items-center space-x-5 px-4 shrink-0"><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">P&amp;G</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Coca-Cola İçecek</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Anadolu Efes</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Philip Morris</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Hunca</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Unilever</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Henkel</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Johnson &amp; Johnson</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Eczacıbaşı</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Evyap</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Nivea</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Çaykur</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Kimberly-Clark</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Sebamed</div></div>
+      <div class="flex items-center space-x-5 px-4 shrink-0"><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">P&amp;G</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Coca-Cola İçecek</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Anadolu Efes</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Philip Morris</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Hunca</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Unilever</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Henkel</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Johnson &amp; Johnson</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Eczacıbaşı</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Evyap</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Nivea</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Çaykur</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Kimberly-Clark</div><div class="px-6 py-3 bg-white rounded border border-gray-200 text-slate-800 font-bold text-sm tracking-wide shadow-sm hover:border-duru-red corporate-transition whitespace-nowrap">Sebamed</div></div>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 text-center">
+    <a href="is-ortaklari.html" class="inline-flex items-center px-6 py-3 bg-duru-navy hover:bg-duru-darknavy text-white text-xs font-bold rounded uppercase tracking-wider corporate-transition gap-2">
+      <span>Tüm İş Ortaklarımızı İnceleyin</span>
+      <span class="material-symbols-outlined text-base">arrow_forward</span>
+    </a>
+  </div>
+</section>
+
+<!-- Kurumsal İlkeler -->
+<section class="py-16 bg-duru-cream">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white p-7 rounded-xl border border-gray-200 shadow-sm">
+        <span class="text-xs font-mono font-bold text-duru-red">01 / İLKE</span>
+        <h3 class="text-lg font-serif font-bold text-slate-900 mt-2">Dürüst ve Şeffaf Ticaret</h3>
+        <p class="text-xs text-slate-600 mt-2 leading-relaxed">1973'ten bu yana üretici firmalar ve perakende iş ortaklarıyla uzun vadeli, güven temelli ilişkiler kuruyoruz.</p>
+      </div>
+      <div class="bg-white p-7 rounded-xl border border-gray-200 shadow-sm">
+        <span class="text-xs font-mono font-bold text-duru-navy">02 / İLKE</span>
+        <h3 class="text-lg font-serif font-bold text-slate-900 mt-2">Operasyonel Süreklilik</h3>
+        <p class="text-xs text-slate-600 mt-2 leading-relaxed">Akıllı depo otomasyonu, iklim kontrollü saklama ve zamanında teslimat disipliniyle raflarda kesintisiz bulunurluk sağlıyoruz.</p>
+      </div>
+      <div class="bg-white p-7 rounded-xl border border-gray-200 shadow-sm">
+        <span class="text-xs font-mono font-bold text-duru-red">03 / İLKE</span>
+        <h3 class="text-lg font-serif font-bold text-slate-900 mt-2">İnsan Odaklı Kültür</h3>
+        <p class="text-xs text-slate-600 mt-2 leading-relaxed">Başarımızın arkasındaki en büyük güç olan çalışanlarımızın gelişimine, eğitimine ve ortak kurum kültürüne yatırım yapıyoruz.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<!-- BEGIN: MainFooter -->
+<footer class="bg-[#D20A11] text-white border-t border-[#B1080E] mt-auto" data-purpose="corporate-footer">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4 space-y-6">
+        <a href="index.html" class="flex items-center space-x-3 group">
+          <div class="bg-white p-2 rounded-lg shadow-sm flex items-center justify-center shrink-0">
+            <svg class="w-8 h-8 text-[#D20A11]" fill="currentColor" viewBox="0 0 100 100">
+              <path d="M50 8 C46 22, 34 32, 34 46 C34 58, 44 68, 56 68 C48 62, 45 52, 47 43 C49 32, 57 20, 50 8 Z"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-baseline space-x-1">
+              <span class="font-serif font-bold text-2xl text-white leading-none">DURU</span>
+              <span class="font-serif italic font-semibold text-xs text-white/90">50. yıl</span>
+            </div>
+            <span class="text-[9px] tracking-[0.25em] text-white/80 font-bold block mt-0.5">GRUP • 1973</span>
+          </div>
+        </a>
+        <p class="text-xs text-white/90 leading-relaxed font-light">
+          1973'ten bugüne gıda, içecek, temizlik, kozmetik ve kişisel bakım ürünlerini 32.000 satış noktasına, HORECA işletmelerine, Cash&amp;Carry ve Duru Sanal Depo B2B kanallarına ulaştıran köklü dağıtım gücü.
+        </p>
+        <div class="flex space-x-3 pt-2">
+          <a aria-label="LinkedIn" class="w-8 h-8 rounded-full bg-white/10 border border-white/30 flex items-center justify-center text-white hover:bg-white hover:text-[#D20A11] corporate-transition text-xs" href="iletisim.html">in</a>
+          <a aria-label="X" class="w-8 h-8 rounded-full bg-white/10 border border-white/30 flex items-center justify-center text-white hover:bg-white hover:text-[#D20A11] corporate-transition text-xs" href="iletisim.html">𝕏</a>
+          <a aria-label="YouTube" class="w-8 h-8 rounded-full bg-white/10 border border-white/30 flex items-center justify-center text-white hover:bg-white hover:text-[#D20A11] corporate-transition text-xs" href="sirket-kulturu.html">yt</a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2 space-y-4">
+        <h4 class="text-xs font-bold uppercase tracking-wider text-white border-b border-white/20 pb-2">Kurumsal</h4>
+        <ul class="space-y-2.5 text-xs text-white/90 font-light">
+          <li><a class="hover:text-white hover:underline corporate-transition" href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a class="hover:text-white hover:underline corporate-transition" href="tarihce.html">Tarihçemiz (1973–2024)</a></li>
+          <li><a class="hover:text-white hover:underline corporate-transition" href="sirket-kulturu.html">Şirket Kültürümüz</a></li>
+          <li><a class="hover:text-white hover:underline corporate-transition" href="sosyal-sorumluluk.html">Sosyal Sorumluluk</a></li>
+          <li><a class="hover:text-white hover:underline corporate-transition" href="insan-kaynaklari.html">İnsan Kaynakları</a></li>
+          <li><a class="hover:text-white hover:underline corporate-transition" href="is-ortaklari.html">İş Ortakları &amp; Markalar</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3 space-y-4">
+        <h4 class="text-xs font-bold uppercase tracking-wider text-white border-b border-white/20 pb-2">Faaliyet &amp; Teknoloji</h4>
+        <ul class="space-y-2.5 text-xs text-white/90 font-light">
+          <li><a class="hover:text-white hover:underline corporate-transition font-medium text-white" href="lojistik-agi.html">Lojistik Ağımız &amp; Akıllı Depolar</a></li>
+          <li><a class="hover:text-white hover:underline corporate-transition" href="sanal-depo-b2b.html">Duru Sanal Depo B2B Portalı</a></li>
+          <li><a class="hover:text-white hover:underline corporate-transition" href="faaliyet-alanlari.html#gida">Gıda &amp; Atıştırmalık Dağıtımı</a></li>
+          <li><a class="hover:text-white hover:underline corporate-transition" href="faaliyet-alanlari.html#kozmetik">Itriyat, Kozmetik &amp; Kişisel Bakım</a></li>
+          <li><a class="hover:text-white hover:underline corporate-transition" href="faaliyet-alanlari.html#temizlik">Deterjan &amp; Temizlik Grubu</a></li>
+          <li><a class="hover:text-white hover:underline corporate-transition" href="faaliyet-alanlari.html#icecek">Meşrubat, İçecek &amp; Deniz Malzemeleri</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3 space-y-4">
+        <h4 class="text-xs font-bold uppercase tracking-wider text-white border-b border-white/20 pb-2">İletişim &amp; Merkezler</h4>
+        <div class="text-xs space-y-3 leading-relaxed text-white/90 font-light">
+          <p><strong class="text-white font-semibold">Genel Merkez:</strong><br>Duru Plaza, Maslak Mah. Büyükdere Cad. No: 120 Sarıyer / İstanbul</p>
+          <p><strong class="text-white font-semibold">Manavgat Akıllı Lojistik Kampüsü:</strong><br>Sorgun Mah. Titreyengöl Cad. No: 42 Manavgat / Antalya</p>
+          <p><strong class="text-white font-semibold">Marmara Lojistik Üssü:</strong><br>Gebze Organize Sanayi Bölgesi (GOSB) Kocaeli</p>
+          <p class="pt-1">
+            <span class="block"><strong class="text-white font-semibold">Tel:</strong> +90 (216) 444 00 50</span>
+            <span class="block"><strong class="text-white font-semibold">E-Posta:</strong> kurumsal@durugrup.com.tr</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="border-t border-white/20 bg-duru-darkred text-[11px] text-white/80 py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div>© 2026 Duru Grup Tedarik ve Dağıtım A.Ş. Tüm hakları saklıdır.</div>
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+        <a class="hover:text-white hover:underline corporate-transition" href="cerez-politikasi.html">Çerez Tercihleri</a>
+        <span>•</span>
+        <a class="hover:text-white hover:underline corporate-transition" href="kvkk.html">Kişisel Verilerin Korunması (KVKK)</a>
+        <span>•</span>
+        <a class="hover:text-white hover:underline corporate-transition" href="bilgi-toplumu-hizmetleri.html">Bilgi Toplumu Hizmetleri</a>
+        <span>•</span>
+        <a class="hover:text-white hover:underline corporate-transition" href="etik-bildirim-hatti.html">Etik Bildirim Hattı</a>
+        <span>•</span>
+        <a class="hover:text-white hover:underline corporate-transition" href="iletisim.html">İletişim</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- END: MainFooter -->
+<script src="assets/site.js"></script>
+
+</body>
+</html>
