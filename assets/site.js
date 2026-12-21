@@ -6,7 +6,7 @@
     { title: 'Ana Sayfa', url: 'index.html', category: 'Genel', keywords: 'duru grup ana sayfa kurumsal tedarik dagitim 1973' },
     { title: 'Hakkımızda', url: 'hakkimizda.html', category: 'Kurumsal', keywords: 'hakkimizda gida icecek temizlik kozmetik horeca perakende upron cash carry sanal depo 32000' },
     { title: 'Tarihçemiz (1973–2024)', url: 'tarihce.html', category: 'Kurumsal', keywords: 'tarihce yasar duru sakip inceel antalya 1973 izmir ecza pazarlama philip morris p&g hunca durug2m upron coca cola sanal depo 50 yil denizli anadolu efes' },
-    { title: 'Şirket Kültürümüz', url: 'sirket-kulturu.html', category: 'Kurumsal', keywords: 'sirket kulturu 50 yil galasi birlikte kesfediyoruz vietnam kuba tayland bali misir gezi ekip' },
+    { title: 'Şirket Kültürümüz (Hakkımızda)', url: 'hakkimizda.html#sirket-kulturu', category: 'Kurumsal', keywords: 'sirket kulturu 50 yil galasi birlikte kesfediyoruz vietnam kuba tayland bali misir gezi ekip' },
     { title: 'Sosyal Sorumluluk & Duru Akademi', url: 'sosyal-sorumluluk.html', category: 'Kurumsal', keywords: 'sosyal sorumluluk duru akademi spor kulubu staj surdurulebilirlik egitim toplumsal' },
     { title: 'Faaliyet Alanlarımız & Kategoriler', url: 'faaliyet-alanlari.html', category: 'Operasyon', keywords: 'faaliyet alanlari itriyat kozmetik deterjan temizlik mesrubat icecek deniz malzemesi gida horeca' },
     { title: 'Lojistik Ağımız & Akıllı Depolar', url: 'lojistik-agi.html', category: 'Operasyon', keywords: 'lojistik agi manavgat akilli depo gebze marmara ankara izmir denizli harita wms panorama erp' },
