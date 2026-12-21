@@ -187,11 +187,9 @@
 <main class="flex-1">
 <section class="relative bg-duru-darknavy text-white overflow-hidden border-b border-white/10">
   <div class="absolute inset-0 pointer-events-none">
-    <div class="absolute inset-0 bg-gradient-to-br from-duru-darknavy via-duru-navy to-[#091f52]"></div>
-    <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-duru-red/15 blur-3xl"></div>
-    <div class="absolute left-0 bottom-0 w-full h-px bg-gradient-to-r from-transparent via-duru-red/60 to-transparent"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-duru-darknavy via-duru-navy to-[#001952]"></div>
   </div>
-  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20">
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-18">
     <nav aria-label="Breadcrumb" class="flex items-center space-x-2 text-xs text-slate-300 mb-6">
       <a href="index.html" class="hover:text-white corporate-transition">Ana Sayfa</a>
       <span class="text-white/40">/</span>
@@ -199,7 +197,7 @@
       <span class="text-white font-semibold">İş Ortakları</span>
     </nav>
     <div class="max-w-3xl space-y-4">
-      <div class="inline-flex items-center space-x-2 bg-white/10 border border-white/15 px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest uppercase text-red-200">
+      <div class="inline-flex items-center space-x-2.5 bg-white/10 border border-white/20 px-4 py-1.5 rounded-full text-[11px] font-semibold tracking-widest uppercase text-white">
         <span class="w-2 h-2 rounded-full bg-duru-red"></span>
         <span>MARKA PORTFÖYÜMÜZ</span>
       </div>
@@ -210,302 +208,304 @@
   </div>
 </section>
 
-<section class="py-16 bg-slate-50 border-b border-gray-200">
+<section class="py-16 bg-white border-b border-gray-200">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 pb-6 border-b border-gray-200">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 pb-6 border-b border-gray-100">
       <div>
         <h2 class="text-2xl md:text-3xl font-serif font-bold text-slate-900">Çalıştığımız Markalar</h2>
         <p class="text-xs md:text-sm text-slate-500 mt-1">Kategoriye göre filtreleyebilir veya marka adıyla arayabilirsiniz.</p>
       </div>
       <div class="relative w-full md:w-72">
         <span class="material-symbols-outlined absolute left-3 top-2.5 text-slate-400 text-lg">search</span>
-        <input id="brand-search" type="search" placeholder="Marka ara..." class="w-full pl-10 pr-4 py-2.5 rounded-lg border border-gray-300 bg-white text-xs focus:border-duru-navy focus:ring-1 focus:ring-duru-navy">
+        <input id="brand-search" type="search" placeholder="Marka ara..." class="w-full pl-10 pr-4 py-2.5 rounded-lg border border-gray-200 bg-slate-50 text-xs text-slate-800 focus:bg-white focus:border-duru-navy focus:ring-1 focus:ring-duru-navy">
       </div>
     </div>
 
     <div class="flex flex-wrap gap-2 mb-8">
-      <button type="button" data-bcat="all" class="bcat-btn px-4 py-2 rounded-full text-xs font-bold bg-duru-red text-white corporate-transition">Tümü (65)</button>
-      <button type="button" data-bcat="Kozmetik & Kişisel Bakım" class="bcat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white border border-gray-200 text-slate-700 hover:border-duru-navy corporate-transition">Kozmetik &amp; Kişisel Bakım</button>
-      <button type="button" data-bcat="Gıda & İçecek" class="bcat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white border border-gray-200 text-slate-700 hover:border-duru-navy corporate-transition">Gıda &amp; İçecek</button>
-      <button type="button" data-bcat="Temizlik & Ev Bakım" class="bcat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white border border-gray-200 text-slate-700 hover:border-duru-navy corporate-transition">Temizlik &amp; Ev Bakım</button>
-      <button type="button" data-bcat="Deniz & Yaşam" class="bcat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white border border-gray-200 text-slate-700 hover:border-duru-navy corporate-transition">Deniz &amp; Yaşam</button>
-      <button type="button" data-bcat="Tütün & Tedarik" class="bcat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white border border-gray-200 text-slate-700 hover:border-duru-navy corporate-transition">Tütün &amp; Tedarik</button>
+      <button type="button" data-bcat="all" class="bcat-btn px-4 py-2 rounded text-xs font-bold bg-duru-navy text-white corporate-transition">Tümü (65)</button>
+      <button type="button" data-bcat="Kozmetik & Kişisel Bakım" class="bcat-btn px-4 py-2 rounded text-xs font-semibold bg-slate-50 border border-gray-200 text-slate-700 hover:border-duru-navy hover:text-duru-navy corporate-transition">Kozmetik &amp; Kişisel Bakım</button>
+      <button type="button" data-bcat="Gıda & İçecek" class="bcat-btn px-4 py-2 rounded text-xs font-semibold bg-slate-50 border border-gray-200 text-slate-700 hover:border-duru-navy hover:text-duru-navy corporate-transition">Gıda &amp; İçecek</button>
+      <button type="button" data-bcat="Temizlik & Ev Bakım" class="bcat-btn px-4 py-2 rounded text-xs font-semibold bg-slate-50 border border-gray-200 text-slate-700 hover:border-duru-navy hover:text-duru-navy corporate-transition">Temizlik &amp; Ev Bakım</button>
+      <button type="button" data-bcat="Deniz & Yaşam" class="bcat-btn px-4 py-2 rounded text-xs font-semibold bg-slate-50 border border-gray-200 text-slate-700 hover:border-duru-navy hover:text-duru-navy corporate-transition">Deniz &amp; Yaşam</button>
+      <button type="button" data-bcat="Tütün & Tedarik" class="bcat-btn px-4 py-2 rounded text-xs font-semibold bg-slate-50 border border-gray-200 text-slate-700 hover:border-duru-navy hover:text-duru-navy corporate-transition">Tütün &amp; Tedarik</button>
     </div>
 
     <div id="brand-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
       
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="p&g" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">P&G</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="coca-cola i̇çecek" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Coca-Cola İçecek</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="anadolu efes" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Anadolu Efes</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="philip morris" data-cat="Tütün & Tedarik">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Philip Morris</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Tütün & Tedarik</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="hunca" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Hunca</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="unilever" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Unilever</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="henkel" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Henkel</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="johnson & johnson" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Johnson & Johnson</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="eczacıbaşı" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Eczacıbaşı</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="evyap" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Evyap</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="nivea" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Nivea</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="kimberly-clark" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Kimberly-Clark</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="molfix" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Molfix</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="çaykur" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Çaykur</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="kurukahveci mehmet efendi" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Kurukahveci Mehmet Efendi</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="heinz" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Heinz</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="marmarabirlik" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Marmarabirlik</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="kristal yağları" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Kristal Yağları</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="savola gıda" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Savola Gıda</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="gülsan gıda" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Gülsan Gıda</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="hasata" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Hasata</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="dalan" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Dalan</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="golden rose" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Golden Rose</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="sebamed" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Sebamed</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="wella" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Wella</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="rebul" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Rebul</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="biota" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Biota</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="bebak" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Bebak</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="celenes" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Celenes</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="eda taşpınar" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Eda Taşpınar</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="hobi kozmetik" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Hobi Kozmetik</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="kopaş" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Kopaş</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="lancaster" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Lancaster</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="morfose" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Morfose</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="nascita" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Nascita</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="selen kozmetik" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Selen Kozmetik</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="senso kozmetik" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Senso Kozmetik</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="splat" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Splat</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="sudocrem" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Sudocrem</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="veet" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Veet</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="wee baby" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Wee Baby</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="durex" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Durex</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="derby" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Derby</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="haleon" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Haleon</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="banat" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Banat</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="parex" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Parex</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="sinai kimya" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Sinai Kimya</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="pinkim" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Pinkim</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="stepy" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Stepy</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="lüks pamuk" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Lüks Pamuk</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="aqua marina" data-cat="Deniz & Yaşam">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Aqua Marina</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Deniz & Yaşam</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="intex" data-cat="Deniz & Yaşam">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Intex</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Deniz & Yaşam</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="mondo toys" data-cat="Deniz & Yaşam">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Mondo Toys</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Deniz & Yaşam</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="fentoys" data-cat="Deniz & Yaşam">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Fentoys</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Deniz & Yaşam</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="akınal" data-cat="Deniz & Yaşam">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Akınal</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Deniz & Yaşam</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="neta plastik" data-cat="Deniz & Yaşam">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Neta Plastik</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Deniz & Yaşam</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="anthemis" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Anthemis</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="ataş group" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Ataş Group</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="ceren kırtasiye" data-cat="Deniz & Yaşam">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Ceren Kırtasiye</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Deniz & Yaşam</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="gebece bitkisel" data-cat="Kozmetik & Kişisel Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Gebece Bitkisel</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="poblex" data-cat="Temizlik & Ev Bakım">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Poblex</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="tarpaz" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Tarpaz</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="treda" data-cat="Gıda & İçecek">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Treda</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Gıda & İçecek</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="varta" data-cat="Deniz & Yaşam">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Varta</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Deniz & Yaşam</div>
-      </div>
-      <div class="brand-card bg-white px-6 py-6 rounded-xl border border-gray-200 hover:border-duru-navy hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[110px]" data-name="ve-ge" data-cat="Deniz & Yaşam">
-        <div class="text-base font-serif font-bold text-slate-900 tracking-tight">Ve-Ge</div>
-        <div class="text-[11px] text-slate-400 mt-1.5 font-medium">Deniz & Yaşam</div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="p&g" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">P&G</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="coca-cola i̇çecek" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Coca-Cola İçecek</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="anadolu efes" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Anadolu Efes</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="philip morris" data-cat="Tütün & Tedarik">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Philip Morris</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Tütün & Tedarik</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="hunca" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Hunca</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="unilever" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Unilever</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="henkel" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Henkel</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="johnson & johnson" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Johnson & Johnson</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="eczacıbaşı" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Eczacıbaşı</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="evyap" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Evyap</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="nivea" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Nivea</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="kimberly-clark" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Kimberly-Clark</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="molfix" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Molfix</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="çaykur" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Çaykur</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="kurukahveci mehmet efendi" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Kurukahveci Mehmet Efendi</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="heinz" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Heinz</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="marmarabirlik" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Marmarabirlik</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="kristal yağları" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Kristal Yağları</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="savola gıda" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Savola Gıda</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="gülsan gıda" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Gülsan Gıda</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="hasata" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Hasata</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="dalan" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Dalan</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="golden rose" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Golden Rose</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="sebamed" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Sebamed</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="wella" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Wella</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="rebul" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Rebul</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="biota" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Biota</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="bebak" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Bebak</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="celenes" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Celenes</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="eda taşpınar" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Eda Taşpınar</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="hobi kozmetik" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Hobi Kozmetik</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="kopaş" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Kopaş</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="lancaster" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Lancaster</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="morfose" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Morfose</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="nascita" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Nascita</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="selen kozmetik" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Selen Kozmetik</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="senso kozmetik" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Senso Kozmetik</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="splat" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Splat</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="sudocrem" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Sudocrem</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="veet" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Veet</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="wee baby" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Wee Baby</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="durex" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Durex</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="derby" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Derby</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="haleon" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Haleon</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="banat" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Banat</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="parex" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Parex</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="sinai kimya" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Sinai Kimya</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="pinkim" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Pinkim</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="stepy" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Stepy</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="lüks pamuk" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Lüks Pamuk</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="aqua marina" data-cat="Deniz & Yaşam">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Aqua Marina</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Deniz & Yaşam</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="intex" data-cat="Deniz & Yaşam">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Intex</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Deniz & Yaşam</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="mondo toys" data-cat="Deniz & Yaşam">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Mondo Toys</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Deniz & Yaşam</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="fentoys" data-cat="Deniz & Yaşam">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Fentoys</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Deniz & Yaşam</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="akınal" data-cat="Deniz & Yaşam">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Akınal</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Deniz & Yaşam</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="neta plastik" data-cat="Deniz & Yaşam">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Neta Plastik</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Deniz & Yaşam</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="anthemis" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Anthemis</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="ataş group" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Ataş Group</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="ceren kırtasiye" data-cat="Deniz & Yaşam">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Ceren Kırtasiye</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Deniz & Yaşam</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="gebece bitkisel" data-cat="Kozmetik & Kişisel Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Gebece Bitkisel</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Kozmetik & Kişisel Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="poblex" data-cat="Temizlik & Ev Bakım">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Poblex</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Temizlik & Ev Bakım</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="tarpaz" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Tarpaz</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="treda" data-cat="Gıda & İçecek">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Treda</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Gıda & İçecek</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="varta" data-cat="Deniz & Yaşam">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Varta</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Deniz & Yaşam</div>
+      </div>
+      <div class="brand-card bg-white px-5 py-6 rounded-lg border border-gray-200 hover:border-duru-red hover:shadow-md corporate-transition flex flex-col items-center justify-center text-center min-h-[104px]" data-name="ve-ge" data-cat="Deniz & Yaşam">
+        <div class="text-base font-bold text-slate-800 tracking-tight">Ve-Ge</div>
+        <div class="text-[11px] text-slate-500 mt-1.5 font-medium">Deniz & Yaşam</div>
       </div>
     </div>
     <div id="brand-empty" class="hidden py-10 text-center text-sm text-slate-500">Aramanızla eşleşen marka bulunamadı.</div>
   </div>
 </section>
 
-<section class="py-14 bg-slate-900 text-white">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-    <div>
-      <h3 class="text-2xl font-serif font-bold">Markanızı 32.000 Satış Noktasına Taşıyın</h3>
-      <p class="text-sm text-slate-300 mt-1">Üretici ve ithalatçı markalar için ulusal ve bölgesel dağıtım iş birliği görüşmeleri.</p>
+<section class="py-14 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-8 md:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h3 class="text-2xl font-serif font-bold text-slate-900">Markanızı 32.000 Satış Noktasına Taşıyın</h3>
+        <p class="text-sm text-slate-600 mt-1">Üretici ve ithalatçı markalar için ulusal ve bölgesel dağıtım iş birliği görüşmeleri.</p>
+      </div>
+      <a href="iletisim.html" class="px-7 py-3 bg-duru-red hover:bg-duru-darkred text-white text-xs font-bold rounded uppercase tracking-wider shrink-0 shadow-sm corporate-transition">İş Birliği Başvurusu →</a>
     </div>
-    <a href="iletisim.html" class="px-6 py-3 bg-duru-red hover:bg-duru-darkred text-white text-xs font-bold rounded uppercase tracking-wider shrink-0 corporate-transition">İş Birliği Başvurusu →</a>
   </div>
 </section>
 
@@ -623,9 +623,9 @@
     btn.addEventListener('click', function() {
       activeCat = btn.getAttribute('data-bcat');
       document.querySelectorAll('.bcat-btn').forEach(function(b) {
-        b.className = 'bcat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white border border-gray-200 text-slate-700 hover:border-duru-navy corporate-transition';
+        b.className = 'bcat-btn px-4 py-2 rounded text-xs font-semibold bg-slate-50 border border-gray-200 text-slate-700 hover:border-duru-navy hover:text-duru-navy corporate-transition';
       });
-      btn.className = 'bcat-btn px-4 py-2 rounded-full text-xs font-bold bg-duru-red text-white corporate-transition';
+      btn.className = 'bcat-btn px-4 py-2 rounded text-xs font-bold bg-duru-navy text-white corporate-transition';
       applyFilter();
     });
   });
